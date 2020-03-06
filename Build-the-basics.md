@@ -14,7 +14,7 @@ Before we start adding any tags that displays input fields or texts, we'll first
 **Result:**
 <img src="https://i.imgur.com/SY5PMKl.png" width=700 align="center">
 
-#### Children tags
+#### Children:
 Data type | Tags | Description | Default
 ----------|------|-------------|--------
 string | `<defName>` | acts as identifier for your settings. It is suggested to use unique names to avoid incompatibility. | null
