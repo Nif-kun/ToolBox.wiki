@@ -1,5 +1,5 @@
 ### SettingsDef
-Before we start adding any tags that displays input fields or texts, we'll first need to create the main def that makes the settings itself: <ToolBox.SettingsDef>
+Before we start adding any tags that displays input fields or texts, we'll first need to create the main def that makes the settings itself: <ToolBox.SettingsDef>. It creates the button and content window of your settings. 
 
 ```XML
 <?xml version="1.0" encoding="utf-8" ?>
@@ -13,8 +13,6 @@ Before we start adding any tags that displays input fields or texts, we'll first
 
 Result:
 <img src="https://i.imgur.com/SY5PMKl.png" width=700 align="center">
-
-The `<ToolBox.SettingsDef>` creates the button and content window of your settings. 
 
 #### Children tags
 Data type | Tags | Description | Default
