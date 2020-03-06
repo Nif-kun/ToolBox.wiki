@@ -45,4 +45,4 @@ The `<thingList>` only has two tags:
 ```
 
 **Result:**
-![](https://i.imgur.com/nuPNXkL.png)
+<img src="https://i.imgur.com/nuPNXkL.png" width=700 align="center">
