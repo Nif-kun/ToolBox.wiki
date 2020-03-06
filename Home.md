@@ -1,6 +1,4 @@
-<p align="center">
-<img src="https://i.imgur.com/06kBl8a.jpg">
-</p>
+<img src="https://i.imgur.com/06kBl8a.jpg" align="center">
 
 ---
 
