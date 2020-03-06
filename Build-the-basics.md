@@ -12,7 +12,7 @@ Before we start adding any tags that displays input fields or texts, we'll first
 ```
 
 Result:
-<img src="https://i.imgur.com/GLdzY00.png" width=700 align="center">
+<img src="https://i.imgur.com/SY5PMKl.png" width=700 align="center">
 
 The `<ToolBox.SettingsDef>` creates the button and content window of your settings. 
 
@@ -24,4 +24,4 @@ string | `<label>` | displayed name of the category button. | null
 CategoryLevel  | `<level>` | layer position within the category list: Top, Middle, and Bottom. | Middle
 float | `<position>` | the button position within the layer. (Lower value is displayed at top.) | 0.0
 float | `<width>`,`<height>` | applies to the size of the content window. | 0.0 (*auto adapts*)
-bool | `<scrollbar>` |  | true
+bool | `<scrollbar>` | either shows or hide the scrollbar of the content window. However, scrollbars will only appear if the size of the window is bigger than the default. | true
