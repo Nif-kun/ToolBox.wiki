@@ -7,5 +7,3 @@
 ### Set up
 * [[Requirements | Requirements]]
 * 
-
-#### Tags
