@@ -15,4 +15,6 @@ ToolBox is an XML based framework, designed for making mod settings that allow c
 * Text based and line separator tags
 
 ### Changelog
-* Inital release [1.0.0.0]
+* Build update [1.0.0.1]
+  * Default header of '<flammabilityCol>' is now "Flammability" instead of "Burn". The width and header position has been adjusted.
+* Initial release [1.0.0.0]
