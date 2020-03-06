@@ -17,6 +17,9 @@ Result:
 The `<ToolBox.SettingsDef>` creates the button and content window of your settings. 
 
 #### Children tags
-* `<defName>` - acts as identifier for your settings. It is suggested to use unique names to avoid incompatibility.
-* `<label>` - the displayed name of the category button.
-* `<level>` - the layer position within the category list: Top, Middle, and Bottom. (Home button is at Top.)
+* (string)`<defName>` - acts as identifier for your settings. It is suggested to use unique names to avoid incompatibility.
+* (string)`<label>` - displayed name of the category button.
+* (CategoryLevel)`<level>` - layer position within the category list: Top, Middle, and Bottom.
+* (float)`<position>` - the button position within the layer. (Lower value is displayed at top.)
+* (float)`<width>` and `<height>` - applies to the size of the content window.
+* (bool)`<scrollbar>`
