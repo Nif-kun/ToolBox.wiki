@@ -46,3 +46,5 @@ The `<thingList>` only has two tags:
 
 **Result:**
 <img src="https://i.imgur.com/nuPNXkL.png" width=700 align="center">
+
+#### Child tags of Configurator
