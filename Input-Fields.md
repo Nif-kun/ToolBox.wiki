@@ -1,5 +1,5 @@
 ### Configurator tag
-The primary use of ToolBox is to provide input fields to change ThingDef properties. However, ToolBox doesn't really know what ThingDef(s) we want to change. And for that, we first need to add `<configurator>`; a child tag of `<ToolBox.SettingsDef>`. 
+The primary use of ToolBox is to provide input fields to change ThingDef properties. However, ToolBox doesn't really know what ThingDef(s) we want to change. And for that, we first need to add `<configurator>`; a child tag of `<ToolBox.SettingsDef>`. Keep in mind, `<configurator>` is a listing of UI_Configurator class, meaning any of it's child tags must be inside an `<li>` tag.
 
 ```XML
 <ToolBox.SettingsDef>
@@ -7,16 +7,18 @@ The primary use of ToolBox is to provide input fields to change ThingDef propert
     <label>TestMod</label>
     <level>Middle</level>
     <configurator>
-        <thingList>
-            <!--list of ThingDefs-->
-        </thingList>
+        <li>
+            <thingList>
+                <!--list of ThingDefs-->
+            </thingList>
+        </li>
     </configurator>
 </ToolBox.SettingsDef>
 ```
 
-We will then need the `<thingList>` tag to get which ThingDefs to change value. Keep in mind, `<thingList>` is a listing of ThingProp class, meaning any of it's child tags must be inside an `<li>` tag.
+We will then need the `<thingList>` tag to get which ThingDefs to change value. Much like the `<configurator>`, `<thingList>` is also a listing, therefore any child tag must also be inside an `<li>`.
 
-The `<thingList>` has only two tags:
+The `<thingList>` only has two tags:
 * [string]`<defName>` - the defName of the ThingDef that will have its value changed;
 * [float]`<pos>` - the displayed position of the ThingDef. (lower value is displayed at top.)
 
@@ -24,11 +26,23 @@ The `<thingList>` has only two tags:
 
 ```XML
 <configurator>
-    <thingList>
-        <li><defName>testThing0</defName></li>
-        <li><defName>testThing1</defName><pos>1</pos></li>
-    </thingList>
+    <li>
+        <thingList>
+            <li><defName>testThing0</defName></li>
+            <li><defName>testThing1</defName><pos>1</pos></li>
+        </thingList>
+        <labelCol>
+            <header>Things</header>
+            <headerPos>13</headerPos>
+            <width>75</width>
+        </labelCol>
+        <costCol>
+            <drawDefault>true</drawDefault>
+            <x>80</x>
+        </costCol>
+    </li>
 </configurator>
 ```
 
-result:
+**Result:**
+![](https://i.imgur.com/nuPNXkL.png)
