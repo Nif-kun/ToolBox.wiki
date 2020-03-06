@@ -1,5 +1,5 @@
 ### General Info
 * [[Home | Home]]
-* [[ThingDef Properties | ThingDef-Properties]]
+* [[User Guide | User-Guide]]
 
 ### Set up
