@@ -1,4 +1,5 @@
 ### General Info
-[[Home | Home]]
+* [[Home | Home]]
+
 
 ### Set up
