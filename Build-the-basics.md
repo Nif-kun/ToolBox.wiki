@@ -11,7 +11,7 @@ Before we start adding any tags that displays input fields or texts, we'll first
 </Defs>
 ```
 
-Result:
+**Result:**
 <img src="https://i.imgur.com/SY5PMKl.png" width=700 align="center">
 
 #### Children tags
