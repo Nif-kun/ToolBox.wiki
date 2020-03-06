@@ -1,5 +1,5 @@
 ### General Info
 * [[Home | Home]]
-* [[User Guide | User-Guide]]
+* [[User guide | User-Guide]]
 
 ### Set up
