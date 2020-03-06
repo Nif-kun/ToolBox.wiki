@@ -11,3 +11,5 @@ Before we start adding any tags that displays input fields or texts, we'll first
     </ToolBox.SettingsDef>    
 </Defs>
 ```
+
+<img src="https://i.imgur.com/GLdzY00.png" width=500 align="center">
