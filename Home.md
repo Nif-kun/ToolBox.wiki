@@ -12,7 +12,7 @@ ToolBox is an XML based framework, designed for making mod settings that allow c
 * Live updates to most of the properties
 * Supports images
 * Auto adjusting content window
-* Text and line separator tags
+* Text based and line separator tags
 
 ### Changelog
 * Inital release [1.0.0.0]
