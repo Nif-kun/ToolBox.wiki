@@ -1,5 +1,5 @@
 ### Design tag
-Before we add any texts, images, or textboxes, we first need to build the parent tag that will allow this. That tag would be `<design>` list, a child tag of `<ToolBox.SettingsDef>`.
+Before adding any texts, images, or textboxes, `<design>` tag must first be created; a child tag of `<ToolBox.SettingsDef>`.
 
 ```XML
 <ToolBox.SettingsDef>
@@ -7,9 +7,7 @@ Before we add any texts, images, or textboxes, we first need to build the parent
     <label>TestMod</label>
     <level>Middle</level>
     <design>
-        <li>
-            <!--label, image, textbox tags-->
-        </li>
+        <!--label, image, textbox tags-->
     </design>
 </ToolBox.SettingsDef>
 ```
@@ -23,5 +21,72 @@ float | `<x>`, `<y>` | coordinates of where it will display.
 float| `<width>`, `<height>` | size of the column. (Height does not apply per field.)
 
 #### Label tag
-`<label>` list acts as a paragraph. It displays text and wraps it based on the given width, textbox, or content window.
+`<label>` list acts as a paragraph. It displays texts and wraps it based on the given width, textbox, or content window.
 
+```XML
+<design>
+    <label>
+        <li>
+            <text>Hello Rimworld!</text>
+        </li>
+    </label>
+</design>
+```
+
+**Result:**
+<img src="https://i.imgur.com/h0HiWMZ.png" width=700 align="center">
+
+`<label>` has two unique tags which are:
+* [string] `<text>` - displays the string inside of the tag.
+* [GameFont] `<fontSize>` - changes the size of the text: Medium, Small, Tiny. (Small is default.)
+
+#### Image tag
+`<image>` list displays images that can be found inside the Textures folder of a mod. 
+
+```XML
+<design>
+    <image>
+        <li>
+            <path>ExampleImage</path>
+            <width>100</width>
+            <height>100</height>
+        </li>
+    </image>
+</design>
+```
+
+`<image>` has two unique tags which are:
+* [string] `<path>` - the location and/or name of the image. It must also be a png.
+* [float] `<scale>` - overall size of the image. (1 is equivalent to full image.)
+
+**Result:**
+<img src="https://i.imgur.com/mWD7cmW.png" width=700 align="center">
+
+#### Textbox tag
+`<textBox>` creates a container for sectioning text or images in a content window. It does not contain any unique tags and only contains `<label>`, `<image>`, and the base tags of Design class.
+
+```XML
+<textBox>
+    <li>
+        <width>350</width>
+	<height>105</height>
+	<image>
+	    <li>
+	        <path>ToolboxIconWithLabel</path>
+		<width>100</width>
+		<height>100</height>
+	    </li>
+	</image>
+	<label>
+	    <li>
+		<text>Hello Rimworld</text>
+		<fontSize>Medium</fontSize>
+		<x>105</x>
+	    </li>
+	</label>
+    </li>
+</textBox>
+```
+
+**Result:**
+<img src="https://i.imgur.com/HLTr0lZ.png" width=700 align="center">
