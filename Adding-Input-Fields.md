@@ -58,3 +58,7 @@ Tags | Default
 
 **Result:**
 <img src="https://i.imgur.com/nuPNXkL.png" width=700 align="center">
+
+### Extras:
+* `<resetButton>` is a tag that displays a single button that can reset the properties of every column of its parent `<configurator>`. `<drawDefault>` applies to it.
+
