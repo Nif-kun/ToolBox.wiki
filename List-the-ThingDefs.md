@@ -1,5 +1,5 @@
 ### Configurator tag
-The primary use of ToolBox is to provide input fields to change ThingDef properties. However, ToolBox doesn't really know which ThingDef(s) we want to change. And for that, we first need to add the `<configurator>`; a child tag of `<ToolBox.SettingsDef>`. However, do note, `<configurator>` is a listing of the UI_Configurator class, meaning any of it's child tags must be inside an `<li>` tag.
+The primary use of ToolBox is to provide input fields to change ThingDef properties. However, ToolBox doesn't really know which ThingDef(s) we want to change. And for that, we first need to add the `<configurator>`; a child tag of `<ToolBox.SettingsDef>`. However, do note, `<configurator>` is a list, meaning any of it's child tags must be inside an `<li>` tag.
 
 ```XML
 <ToolBox.SettingsDef>
