@@ -36,3 +36,25 @@ Tags | Default
 * `<baseHPCol>` and `<costCol>` - never go below 0 in range.
 
 #### Example:
+```XML
+<configurator>
+    <li>
+        <thingList>
+            <li><defName>testThing0</defName></li>
+            <li><defName>testThing1</defName><pos>1</pos></li>
+        </thingList>
+        <labelCol>
+            <header>Things</header>
+            <headerPos>13</headerPos>
+            <width>75</width>
+        </labelCol>
+        <costCol>
+            <drawDefault>true</drawDefault>
+            <x>80</x>
+        </costCol>
+    </li>
+</configurator>
+```
+
+**Result:**
+<img src="https://i.imgur.com/nuPNXkL.png" width=700 align="center">
