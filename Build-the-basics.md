@@ -1,5 +1,5 @@
 ### SettingsDef
-Before we start adding any tags that displays input fields or texts, we'll first need to create the main def that makes the settings itself: <ToolBox.SettingsDef>. It creates the button and content window of your settings. 
+Before adding any tags that displays input fields or texts, the main Def that makes the settings itself must first be made. <ToolBox.SettingsDef> creates the button and content window of your settings. 
 
 ```XML
 <?xml version="1.0" encoding="utf-8" ?>
