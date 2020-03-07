@@ -3,4 +3,4 @@ Any mod that does not have any modifiable ThingDef should be fine. And if it doe
 
 Problems that may occur:
 * Change does not apply and/or save for one or both of the mods.
-* Log errors, typically of Exception kind.
+* Log errors.
