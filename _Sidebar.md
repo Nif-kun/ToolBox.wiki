@@ -7,3 +7,4 @@
 * [[Build the basics | Build-the-basics]]
 * [[List the ThingDefs | List-the-ThingDefs]]
 * [[Adding Input Fields | Adding-Input-Fields]]
+* [[Adding Design | Adding-Design]]
