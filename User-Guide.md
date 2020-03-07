@@ -1,6 +1,8 @@
 ### ThingDef Properties
 Mods that uses ToolBox will have default ThingDef properties and is labeled based on what is it is. However, there may be instances when a mod has relabeled the widgets. Example: Fill is labeled as Cover. There are also varying update types to a property, such as Cost requiring a game restart while Beauty updates after change. Reload required changes are updated live, however, it will not function fully as intended. Reloading the save would fix those issues.
 
+*Note: Label simply displays. It cannot be changed. (Not yet that is.)*
+
 Properties | Description | Update Type
 -----------|-------------|------------
 Label | the name of the ThingDef | Does not apply
