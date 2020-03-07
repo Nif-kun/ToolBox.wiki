@@ -47,6 +47,8 @@ The `<thingList>` only has two tags:
 **Result:**
 <img src="https://i.imgur.com/nuPNXkL.png" width=700 align="center">
 
+***
+
 #### Child tags of Configurator
 Most of the tags that the `<configurator>` has are input columns. It automatically creates an input field from top to bottom, based on the number of ThingDefs in `<thingList>`. In other words, we only need to add an item in `<thingList>`; no need to add more columns. 
 
