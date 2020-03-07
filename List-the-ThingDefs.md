@@ -1,5 +1,5 @@
 ### Configurator tag
-The primary use of ToolBox is to provide input fields to change ThingDef properties. However, ToolBox doesn't really know which ThingDef(s) we want to change. And for that, we first need to add the `<configurator>`; a child tag of `<ToolBox.SettingsDef>`. However, do note, `<configurator>` is a list, meaning any of it's child tags must be inside an `<li>` tag.
+The primary use of ToolBox is to provide input fields to change ThingDef properties. However, ToolBox doesn't really know which ThingDef(s) to modify. And for that, the `<configurator>` must first be added; a child tag of `<ToolBox.SettingsDef>`. However, do note, `<configurator>` is a list, meaning any of it's tags must be inside an `<li>` tag.
 
 ```XML
 <ToolBox.SettingsDef>
@@ -16,7 +16,7 @@ The primary use of ToolBox is to provide input fields to change ThingDef propert
 </ToolBox.SettingsDef>
 ```
 
-We will then need the `<thingList>` tag to get which ThingDefs to change value. Much like the `<configurator>`, `<thingList>` is also a listing, therefore any child tag must also be inside an `<li>`.
+`<thingList>` will then added, to get which ThingDefs to change value. Much like the `<configurator>`, `<thingList>` is also a listing, therefore any tags must also be inside an `<li>`.
 
 The `<thingList>` only has two tags:
 * [string]`<defName>` - the defName of the ThingDef that will have its value changed;
