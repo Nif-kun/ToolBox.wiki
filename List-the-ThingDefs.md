@@ -16,7 +16,7 @@ The primary use of ToolBox is to provide input fields to change ThingDef propert
 </ToolBox.SettingsDef>
 ```
 
-`<thingList>` will then added, to get which ThingDefs to change value. Much like the `<configurator>`, `<thingList>` is also a listing, therefore any tags must also be inside an `<li>`.
+`<thingList>` will then be added, to get which ThingDefs to change value. Much like the `<configurator>`, `<thingList>` is also a listing, therefore any tags must also be inside an `<li>`.
 
 The `<thingList>` only has two tags:
 * [string]`<defName>` - the defName of the ThingDef that will have its value changed;
