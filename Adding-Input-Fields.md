@@ -24,6 +24,10 @@ Tags | Default
 `<fillCol>` | header = "Fill" / headerPos = 6.6 / width 31 / range = 0 ~ 100 
 `<pathCol>` | header = "Path" / headerPos = 5 / width = 40 / range = 0 ~ 9999
 `<flammabilityCol>` | header = "Flammability" / headerPos = 2.2 / width = 85 / range = 0 ~ 100
+`<workCol>` | header = "Work" / headerPos = 3.5 / width = 40 / range = 0 ~ 9999
+`<passabilityCol>` | header = "Passability" / headerPos = 32.5 / width = 130
+`<roofCol>` | header = "Roof" / headerPos = 22.5 / width = 75
+`<linkCol>` | header = "Link" / headerPos = 24.5 /  width = 75
 
 *Note:*
 * `<fillCol>` and `<flammabilityCol>` - never go beyond or below the range of 0-100!
