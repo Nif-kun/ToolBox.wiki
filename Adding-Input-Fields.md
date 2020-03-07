@@ -14,10 +14,11 @@ float | `<min>`, `<max>` | the range of input a field can have.
 bool | `<drawDefault>` | if set by true, it creates the default input field.
 
 ### Property Columns
-The following columns are based on the set of properties a ThingDef has. Refer to [[User Guide]] for more information. 
+The following columns are based on the set of properties a ThingDef has. Refer to [[User Guide]] for more information.
 
 Tags | Default
 -----|--------
+`<labelCol>` | does not apply; must be set by modder.
 `<costCol>` | header = "Cost" / headerPos = 5 / width = 40 / range = 1 ~ 9999
 `<beautyCol>` | header = "Beauty" / headerPos = 2.2 / width = 48.5 / range = -99999 ~ 99999 
 `<baseHPCol>` | header = "BaseHP" / headerPos = 2.2 / width = 56 / range = 1 ~ 999999
@@ -30,5 +31,8 @@ Tags | Default
 `<linkCol>` | header = "Link" / headerPos = 24.5 /  width = 75
 
 *Note:*
+* Default only applies if `<drawDefault>` is  true.
 * `<fillCol>` and `<flammabilityCol>` - never go beyond or below the range of 0-100!
 * `<baseHPCol>` and `<costCol>` - never go below 0 in range.
+
+#### Example:
