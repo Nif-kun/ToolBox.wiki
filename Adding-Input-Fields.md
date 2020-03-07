@@ -18,4 +18,13 @@ The following columns are based on the set of properties a ThingDef has. Refer t
 
 Tags | Default
 -----|--------
-`<costCol>` | header = "Cost" / headerPos = 5 / width = 40 / min & max = 1-9999
+`<costCol>` | header = "Cost" / headerPos = 5 / width = 40 / range = 1 ~ 9999
+`<beautyCol>` | header = "Beauty" / headerPos = 2.2 / width = 48.5 / range = -99999 ~ 99999 
+`<baseHPCol>` | header = "BaseHP" / headerPos = 2.2 / width = 56 / range = 1 ~ 999999
+`<fillCol>` | header = "Fill" / headerPos = 6.6 / width 31 / range = 0 ~ 100 
+`<pathCol>` | header = "Path" / headerPos = 5 / width = 40 / range = 0 ~ 9999
+`<flammabilityCol>` | header = "Flammability" / headerPos = 2.2 / width = 85 / range = 0 ~ 100
+
+*Note:*
+* `<fillCol>` and `<flammabilityCol>` - never go beyond or below the range of 0-100!
+* `<baseHPCol>` and `<costCol>` - never go below 0 in range.
