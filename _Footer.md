@@ -1,2 +1,1 @@
-![](https://i.imgur.com/early6M.png) |
----|
+Support me on <img src="https://i.imgur.com/early6M.png" width=30 align="center"> Ko-fi.com/nifity
