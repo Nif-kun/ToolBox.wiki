@@ -3,8 +3,8 @@
 * [[User guide | User-Guide]]
 
 ### Set up
-* [[Requirements | Requirements]]
-* [[Build the basics | Build-the-basics]]
-* [[List the ThingDefs | List-the-ThingDefs]]
-* [[Adding Input Fields | Adding-Input-Fields]]
-* [[Adding Design | Adding-Design]]
+1. [[Requirements | Requirements]]
+2. [[Build the basics | Build-the-basics]]
+3. [[List the ThingDefs | List-the-ThingDefs]]
+4. [[Adding Input Fields | Adding-Input-Fields]]
+5. [[Adding Design | Adding-Design]]
