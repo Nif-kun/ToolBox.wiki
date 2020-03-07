@@ -1,6 +1,7 @@
 ### General Info
 * [[Home | Home]]
 * [[User guide | User-Guide]]
+* [[Compatibility | Compatibility]]
 
 ### Set up
 1. [[Requirements | Requirements]]
