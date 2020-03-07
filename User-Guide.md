@@ -3,6 +3,7 @@ Mods that uses ToolBox will have default ThingDef properties and is labeled base
 
 Properties | Description | Update Type
 -----------|-------------|------------
+Label | the name of the ThingDef | Does not apply
 Cost | amount of resources needed to construct. | Restart required
 Beauty | rate of how enjoyable an object is to look at. | Live change
 BaseHP | base MaxHP of an object, multiplied with the material. | Live change
