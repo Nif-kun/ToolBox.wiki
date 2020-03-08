@@ -1,1 +1,1 @@
-[![ko-fi](https://www.ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/M4M11GBKJ)[![PayPal](https://i.imgur.com/UxwY8Uz.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=NUYHNTAMU88U6&source)
+[![ko-fi](https://www.ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/M4M11GBKJ)
