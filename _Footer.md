@@ -1,1 +1,1 @@
-Support me on <img src="https://i.imgur.com/early6M.png" width=30 align="center"> **[Ko-fi.com/nifity](https://ko-fi.com/nifity)**
+[![ko-fi](https://www.ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/M4M11GBKJ)
