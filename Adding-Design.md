@@ -83,6 +83,8 @@ float| `<width>`, `<height>` | size of the column. (Height does not apply per fi
 * [float] `<length>` - the size of the line, beginning from x or y.
 * [LineType] `<lineType>` - the direction of the line: Horizontal or Vertical. (Horizontal as default)
 
+*Note: `<length>` automatically adapts its size when inside a `<textBox>`, but can still be changed.*
+
 **Result:**
 <img src="https://i.imgur.com/w5SM5Xy.png" width=700 align="center">
 
@@ -101,6 +103,12 @@ float| `<width>`, `<height>` | size of the column. (Height does not apply per fi
 		<height>100</height>
 	    </li>
 	</image>
+        <line>
+            <li>
+                <lineType>Vertical</lineType>
+                <y>106</y>
+            </li>
+        </line>
 	<label>
 	    <li>
 		<text>Hello Rimworld</text>
@@ -113,4 +121,4 @@ float| `<width>`, `<height>` | size of the column. (Height does not apply per fi
 ```
 
 **Result:**
-<img src="https://i.imgur.com/HLTr0lZ.png" width=700 align="center">
+<img src="https://i.imgur.com/nDEZBlK.png" width=700 align="center">
