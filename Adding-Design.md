@@ -39,7 +39,8 @@ float| `<width>`, `<height>` | size of the column. (Height does not apply per fi
 `<label>` has two unique tags which are:
 * [string] `<text>` - displays the string inside of the tag.
 * [GameFont] `<fontSize>` - changes the size of the text: Medium, Small, Tiny. (Small is default.)
-* [bool] `<center>` - places the text on the center of the container. NOTE: only works inside the `<textBox>`.
+* [bool] `<center>` - places the text on the center of the container.
+*Note: `<center>` only functions inside the `<textBox>`*
 
 #### Image tag
 `<image>` list displays images that can be found inside the Textures folder of a mod. 
