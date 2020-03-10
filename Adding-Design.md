@@ -65,8 +65,29 @@ float| `<width>`, `<height>` | size of the column. (Height does not apply per fi
 **Result:**
 <img src="https://i.imgur.com/mWD7cmW.png" width=700 align="center">
 
+#### Line tag
+`<line>` acts as a divider for your content window. It simply creates a straight line.
+
+```XML
+<design>
+    <line>
+        <li>
+            <length>100</length>
+            <y>20</y>
+        </li>
+    </line>
+</design>
+```
+
+`<line>` has two unique tags which are:
+* [float] `<length>` - the size of the line, beginning from x or y.
+* [LineType] `<lineType>` - the direction of the line: Horizontal or Vertical. (Horizontal as default)
+
+**Result:**
+<img src="https://i.imgur.com/w5SM5Xy.png" width=700 align="center">
+
 #### Textbox tag
-`<textBox>` creates a container for sectioning text or images in a content window. It does not contain any unique tags and only contains `<label>`, `<image>`, and the base tags of Design class.
+`<textBox>` creates a container for sectioning text or images in a content window. It does not contain any unique tags and only contains `<label>`, `<image>`, `<line>`, and the base tags of Design class.
 
 ```XML
 <textBox>
