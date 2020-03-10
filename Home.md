@@ -21,7 +21,7 @@ ToolBox is an XML based framework, designed for making mod settings that allow c
   * SettingsDef level default is now Middle.
   * Any LinkFlags that already exists will not be added in the listOptions.
   * Added `<label>` in `<thingList>`. It will replace the collected ThingDef label and allow custom labels.
-  * `<labelCol>` for `<textBox>` now has an option to center text: (bool)`<center>`.
+  * `<label>` for `<textBox>` now has an option to center text: (bool)`<center>`.
   * Added `<line>` which creates a line depending on lineType: Vertical or Horizontal.
 * Build update (v1.0.0.2) [03/07/20]
   * Changed the default min of beautyCol to -99999 instead of -9999.
