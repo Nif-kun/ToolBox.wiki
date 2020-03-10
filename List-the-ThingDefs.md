@@ -18,8 +18,9 @@ The primary use of ToolBox is to provide input fields to change ThingDef propert
 
 `<thingList>` will then be added, to get which ThingDefs to change value. Much like the `<configurator>`, `<thingList>` is also a listing, therefore any tags must also be inside an `<li>`.
 
-The `<thingList>` only has two tags:
+The `<thingList>` only has three tags:
 * [string]`<defName>` - the defName of the ThingDef that will have its value changed;
+* [string]`<label>` - replaces the default label of the selected ThingDef.
 * [float]`<pos>` - the displayed position of the ThingDef. (lower value is displayed at top.)
 
 *Note: `<pos>` has a default of 0.0*
