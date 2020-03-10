@@ -40,6 +40,7 @@ float| `<width>`, `<height>` | size of the column. (Height does not apply per fi
 * [string] `<text>` - displays the string inside of the tag.
 * [GameFont] `<fontSize>` - changes the size of the text: Medium, Small, Tiny. (Small is default.)
 * [bool] `<center>` - places the text on the center of the container.
+
 *Note: `<center>` only functions inside the `<textBox>`*
 
 #### Image tag
