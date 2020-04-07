@@ -27,6 +27,7 @@ Tags | Default
 `<passabilityCol>` | header = "Passability" / headerPos = 32.5 / width = 130
 `<roofCol>` | header = "Roof" / headerPos = 22.5 / width = 75
 `<linkCol>` | header = "Link" / headerPos = 24.5 /  width = 75
+`<terrainCol>` | header = "Terrain" / headerPos = 20.2 /  width = 83
 
 *Note:*
 * Default only applies if `<drawDefault>` is  true.
