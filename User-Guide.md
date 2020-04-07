@@ -16,3 +16,4 @@ Work | time it takes to build an object based on gameticks. 60 ticks is one seco
 Passability | an object's state of being passable: Impassable, PassThroughOnly, or Standable. | Live change
 Roof | an object's roofing mode: Auto, Manual, or None | Reload required
 Link | type of link an object can connect to. There are 16 core linkFlags. | Reload required
+Terrain | an object's terrain requirement: Light, Medium, Heavy. | Live change
