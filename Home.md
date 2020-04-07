@@ -18,7 +18,7 @@ ToolBox is an XML based framework, designed for making mod settings that allow c
 
 ### Changelog
 * Minor Update (v1.0.2.2) [04/07/20]
- * Added <terrainCol> for creating TerrainAffordanceNeeded option button.
+  * Added <terrainCol> for creating TerrainAffordanceNeeded option button.
 * Minor Update (v1.0.1.2) [03/10/20]
   * SettingsDef level default is now Middle.
   * Any LinkFlags that already exists will not be added in the listOptions.
