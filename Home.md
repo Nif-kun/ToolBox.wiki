@@ -17,7 +17,9 @@ ToolBox is an XML based framework, designed for making mod settings that allow c
 * Text based and line separator tags
 
 ### Changelog
-* Minor Update (v1.0.1.0) [03/10/20]
+* Minor Update (v1.0.2.2) [04/07/20]
+ * Added <terrainCol> for creating TerrainAffordanceNeeded option button.
+* Minor Update (v1.0.1.2) [03/10/20]
   * SettingsDef level default is now Middle.
   * Any LinkFlags that already exists will not be added in the listOptions.
   * Added `<label>` in `<thingList>`. It will replace the collected ThingDef label/name and allow custom labels.
